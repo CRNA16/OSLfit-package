@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "OSLfit"
+version = "1.0.0"
+description = "A Python package for Optically Stimulated Luminescence (CW-OSL and LM-OSL) curve fitting and analysis"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0-or-later" }
+authors = [
+    { name = "Billal KHIDER" },
+    { name = "Chahra-Zed BENKHELIFA" },
+]
+keywords = ["luminescence", "OSL", "CW-OSL", "LM-OSL", "curve fitting", "dosimetry", "dating"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["numpy", "scipy", "pandas", "matplotlib", "openpyxl"]
+
+[project.optional-dependencies]
+xls = ["xlrd"]
+test = ["pytest"]
+
+[project.scripts]
+oslfit = "OSLfit.cli:main"
+
+[tool.setuptools]
+packages = ["OSLfit"]
