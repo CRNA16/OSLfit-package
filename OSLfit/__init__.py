@@ -42,7 +42,7 @@ From the command line::
     oslfit PS-LM
 """
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __author__ = "Billal KHIDER and Chahra-Zed BENKHELIFA"
 __license__ = "GPL-3.0-or-later"
 
