@@ -1,4 +1,4 @@
-# OSLfit 1.0.0
+# OSLfit 1.0.1
 
 **OSLfit** is a free (GPL-3.0) Python package for deconvolution of optically stimulated luminescence (OSL) curves: continuous-wave (CW-OSL) and
 linearly modulated (LM-OSL) stimulation, with several kinetic models.
