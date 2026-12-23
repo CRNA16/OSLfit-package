@@ -29,7 +29,8 @@ From the wheel:
 pip install OSLfit-1.0.1-py3-none-any.whl
 
 From the source distribution or the source folder:
-pip install OSLfit-1.0.1.tar.gz
+pip install OSLfit-package-main.zip 
+pip install OSLfit-package-1.0.1.zip (Download from Zenodo)
   
 Requires Python 3.8+ with a graphical matplotlib because the scripts use interactive windows.
 
