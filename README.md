@@ -75,10 +75,6 @@ pytest
 
 Billal KHIDER and Chahra-Zed BENKHELIFA.
 
-## Authors
-
-Billal KHIDER and Chahra-Zed BENKHELIFA.
-
 ## Ciation
 
 If you use OSLfit in your research, please cite:
