@@ -29,7 +29,7 @@ From the wheel:
 pip install OSLfit-1.0.1-py3-none-any.whl
 
 From the source distribution or the source folder:
-pip install OSLfit-package-main.zip (Download from Github or from Zenodo)
+pip install OSLfit-package-main.zip 
 
 Requires Python 3.8+ with a graphical matplotlib because the scripts use interactive windows.
 
@@ -90,4 +90,6 @@ Questions and bug reports: billal.khider@crna.dz and chahra-zed.benkhelifa@crna.
 Copyright (C) 2026 Billal KHIDER and Chahra-Zed BENKHELIFA
 
 OSLfit is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 
+of the License, or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY. See LICENSE for details.
+ribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 
 of the License, or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY. See LICENSE for details.
